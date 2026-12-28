@@ -13,6 +13,8 @@ Instructions are split into small topic files in `.hexiel/instructions/`. Read a
 - Never delete, skip or weaken a test or check to get green. Fix the cause.
 
 ## Topics
+- `.hexiel/instructions/agents-edited-6bb04a-code-style.md` — Code style
+- `.hexiel/instructions/agents-edited-6bb04a-project-structure.md` — Project structure
 - `.hexiel/instructions/defaults-coding-rules-nasa-power-of-10.md` — Coding rules (NASA Power of 10)
 - `.hexiel/instructions/defaults-documentation-comments.md` — Documentation comments
 - `.hexiel/instructions/defaults-research-and-reference-docs.md` — Research and reference docs
